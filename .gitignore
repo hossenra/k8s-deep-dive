@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Kubernetes / cluster credentials
+kubeconfig
+*.kubeconfig
+.kube/
+*-token.txt
+
+# Secrets and env files
+.env
+.env.*
+*.pem
+*.key
+
+# Helm
+charts/*.tgz
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
