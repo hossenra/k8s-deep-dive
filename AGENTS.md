@@ -26,7 +26,7 @@ code, build system, or test suite.
 ## Environment
 
 - Target OS for install scripts/guides: **Ubuntu** (amd64; kind also arm64).
-- Cluster name used throughout: `bongodev-cluster` (kubectl context `kind-bongodev-cluster`).
+- Cluster name used throughout: `razibul-cluster` (kubectl context `kind-razibul-cluster`).
 - Node image: `kindest/node:v1.33.1`. Keep all nodes in `kind-config.yml` on the same version.
 - Example workloads live in the `nginx` namespace.
 
@@ -34,8 +34,8 @@ code, build system, or test suite.
 
 ```bash
 # Create / delete the KIND cluster (run from kind/)
-kind create cluster --config=kind-config.yml --name=bongodev-cluster
-kind delete cluster --name bongodev-cluster
+kind create cluster --config=kind-config.yml --name=razibul-cluster
+kind delete cluster --name razibul-cluster
 
 # Apply examples (namespace first)
 kubectl apply -f namespace.yml

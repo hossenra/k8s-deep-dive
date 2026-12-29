@@ -9,7 +9,7 @@
     - 10 GB disk space
 
 ## 1. Installing Docker, KIND and kubectl
-Install KIND and kubectl using the provided [script](https://github.com/bongodev/k8sStarter/blob/main/kind/installer.sh):
+Install KIND and kubectl using the provided [script](https://github.com/razibul/k8sStarter/blob/main/kind/installer.sh):
 ```bash
   chmod 777 installer.sh
   ./installer.sh
@@ -21,12 +21,12 @@ This will Docker KIND and kubectl!
 ## 2. Setting Up the KIND Cluster
 Create a cluster:
 
-  kind create cluster --config=kind-config.yml --name=bongodev-cluster
+  kind create cluster --config=kind-config.yml --name=razibul-cluster
 
 Verify the cluster:
 ```bash
   kubectl get nodes
-  kubectl cluster-info --context kind-bongodev-cluster
+  kubectl cluster-info --context kind-razibul-cluster
 ```
 ## 3. Accessing the Cluster
 Use kubectl to interact with the cluster:
@@ -73,7 +73,7 @@ Use the token from the previous step to log in.
 Delete the KIND cluster:
 ```bash
 
-kind delete cluster --name bongodev-cluster
+kind delete cluster --name razibul-cluster
 ```
 
 ## 6. Notes
